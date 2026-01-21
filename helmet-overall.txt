@@ -1,0 +1,5 @@
+X-Powered-By                Xóa bỏ header này (Mặc định Express sẽ hiện X-Powered-By: Express), giúp che giấu công nghệ server.
+Content-Security-Policy 	Thiết lập chính sách về các nguồn tài nguyên (script, ảnh) được phép tải, giúp chặn XSS.
+X-Frame-Options         	Thiết lập SAMEORIGIN để ngăn trang web bị nhúng vào iframe lạ, chặn Clickjacking.
+Strict-Transport-Security	Ép trình duyệt luôn sử dụng kết nối bảo mật HTTPS (HSTS).
+X-Content-Type-Options  	Thiết lập nosniff, buộc trình duyệt tuân thủ đúng kiểu file (Content-Type) mà server gửi về.
